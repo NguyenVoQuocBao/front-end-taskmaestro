@@ -1,0 +1,13 @@
+{
+  "enabled": true,
+  "name": "Tự động UI Tiếng Việt",
+  "description": "Tự động nhắc nhở sử dụng tiếng Việt trong UI và responses khi bắt đầu conversation mới",
+  "version": "1",
+  "when": {
+    "type": "promptSubmit"
+  },
+  "then": {
+    "type": "askAgent",
+    "prompt": "Hãy nhớ sử dụng tiếng Việt cho tất cả UI text, labels, messages và responses. Đây là dự án TaskMaestro với giao diện tiếng Việt."
+  }
+}

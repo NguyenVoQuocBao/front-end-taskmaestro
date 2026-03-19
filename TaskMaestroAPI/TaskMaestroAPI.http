@@ -1,0 +1,6 @@
+@TaskMaestroAPI_HostAddress = http://localhost:5038
+
+GET {{TaskMaestroAPI_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
